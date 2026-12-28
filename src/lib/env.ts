@@ -35,6 +35,21 @@ export const env = {
   get contactNotificationEmail() {
     return read("CONTACT_NOTIFICATION_EMAIL");
   },
+  /** Shared secret Vercel Cron sends as "Authorization: Bearer <CRON_SECRET>". */
+  get cronSecret() {
+    return read("CRON_SECRET");
+  },
+  get anthropicConfigured() {
+    return Boolean(read("ANTHROPIC_API_KEY"));
+  },
+  /** Author of AI drafts; defaults to the first active admin. */
+  get blogAuthorEmail() {
+    return read("BLOG_AUTHOR_EMAIL");
+  },
+  /** Who is notified about new AI drafts; defaults to CONTACT_NOTIFICATION_EMAIL. */
+  get blogReviewEmail() {
+    return read("BLOG_REVIEW_EMAIL") ?? read("CONTACT_NOTIFICATION_EMAIL");
+  },
   get blobToken() {
     return read("BLOB_READ_WRITE_TOKEN");
   },

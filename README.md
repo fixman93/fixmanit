@@ -19,15 +19,16 @@ npm run admin:create          # create the first admin user
 npm run dev                   # http://localhost:3000
 ```
 
-| Script                 | Purpose                                        |
-| ---------------------- | ---------------------------------------------- |
-| `npm run dev`          | Development server                             |
-| `npm run build`        | Production build                               |
-| `npm run start`        | Serve the production build                     |
-| `npm run lint`         | ESLint                                         |
-| `npm run typecheck`    | Generate route types and run `tsc --noEmit`    |
-| `npm run format`       | Prettier (with Tailwind class sorting)         |
-| `npm run admin:create` | Create an admin user, or reset an existing one |
+| Script                 | Purpose                                                             |
+| ---------------------- | ------------------------------------------------------------------- |
+| `npm run dev`          | Development server                                                  |
+| `npm run build`        | Production build                                                    |
+| `npm run start`        | Serve the production build                                          |
+| `npm run lint`         | ESLint                                                              |
+| `npm run typecheck`    | Generate route types and run `tsc --noEmit`                         |
+| `npm run format`       | Prettier (with Tailwind class sorting)                              |
+| `npm run admin:create` | Create an admin user, or reset an existing one                      |
+| `npm run blog:import`  | Import Markdown posts from `blog/posts` (dry run without `--apply`) |
 
 ## Environment variables
 
@@ -46,6 +47,10 @@ npm run dev                   # http://localhost:3000
 | `NEXT_PUBLIC_GTM_ID`         | no            | Google Tag Manager container ID (`GTM-…`). Loaded only after cookie consent.                                                        |
 | `GOOGLE_SITE_VERIFICATION`   | no            | Google Search Console HTML-tag token. Can also be set in Admin → Settings.                                                          |
 | `BING_SITE_VERIFICATION`     | no            | Bing Webmaster Tools token. Can also be set in Admin → Settings.                                                                    |
+| `ANTHROPIC_API_KEY`          | for AI drafts | Claude API key. Used by the blog draft cron.                                                                                        |
+| `CRON_SECRET`                | for AI drafts | Random secret (`openssl rand -hex 32`). Vercel Cron sends it to `/api/cron/draft-post`.                                             |
+| `BLOG_AUTHOR_EMAIL`          | no            | Author of AI drafts. Defaults to the first active admin.                                                                            |
+| `BLOG_REVIEW_EMAIL`          | no            | Who is emailed about new drafts. Defaults to `CONTACT_NOTIFICATION_EMAIL`.                                                          |
 
 Only `NEXT_PUBLIC_*` values reach the browser. Contact messages are always stored in MongoDB, so a missing or failing email provider never loses an enquiry. The message is flagged in the admin as not emailed.
 
@@ -101,6 +106,12 @@ The build does not need database access: pages that read content fall back grace
 - **Publishing:** only posts with status _published_ and a publish date in the past are public, in the blog, the sitemap, RSS and every query. Drafts are visible only through the authenticated admin preview. Scheduled posts go live within about 15 minutes of their publish time; saving in the admin takes effect immediately.
 - **Translations:** each post belongs to one locale. To link an English and a Slovenian version for hreflang and the language switcher, give both the same _translation key_. Nothing is translated automatically.
 - **Images:** uploads accept JPEG, PNG, WebP, AVIF and GIF up to 4 MB. The server checks file signatures, not extensions; SVG is rejected.
+
+## Blog drafts written by AI
+
+Every four days Vercel Cron calls `/api/cron/draft-post` (schedule in `vercel.json`). The route takes the next unused topic from `src/content/blog-topics.ts`, writes it in English and Slovenian with the Claude API and saves both versions as **drafts**, with notes on what to fact-check. A reviewer gets an email; nothing is published until someone publishes it in the admin. Editors can also click **Write next draft now** on Admin → Posts.
+
+Safeguards: no new drafts while three AI topics wait for review, at most one run per three days from the cron, a database lock against parallel runs, and unique topic keys and keywords (checked by `validateTopics()`). When the topic bank runs out, the cron proposes a new topic and rejects proposals that overlap existing ones. The editorial plan is in `blog/PLAN.md`.
 
 ## Security notes
 

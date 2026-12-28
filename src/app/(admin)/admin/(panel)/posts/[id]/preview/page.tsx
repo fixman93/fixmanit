@@ -55,6 +55,16 @@ export default async function PreviewPage({ params }: PageProps<"/admin/posts/[i
           Back to editor
         </a>
       </div>
+      {post.reviewNotes ? (
+        <div className="border-warning/40 bg-warning/10 mx-auto mt-6 max-w-3xl rounded-2xl border px-5 py-4 text-sm">
+          <p className="font-semibold">Check before publishing (only visible here)</p>
+          <ul className="mt-2 list-disc space-y-1 pl-5">
+            {post.reviewNotes.split("\n").map((note, i) => (
+              <li key={i}>{note}</li>
+            ))}
+          </ul>
+        </div>
+      ) : null}
       <ArticleView
         locale={locale}
         t={t}

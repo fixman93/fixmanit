@@ -19,12 +19,16 @@ import {
 } from "@/components/admin/ui";
 import { ButtonLink } from "@/components/ui/button";
 import { Input, Select } from "@/components/ui/form";
+import { AiDraftPanel } from "@/components/admin/ai-draft-button";
+import { blogTopics } from "@/content/blog-topics";
 
 export const metadata: Metadata = { title: "Blog posts" };
 void BlogCategory;
 void AdminUser;
 
 const PER_PAGE = 20;
+// The "Write next draft now" action runs on this page and can take a few minutes.
+export const maxDuration = 300;
 
 export default async function PostsPage({ searchParams }: PageProps<"/admin/posts">) {
   const user = await requireAdminPage();
@@ -62,6 +66,13 @@ export default async function PostsPage({ searchParams }: PageProps<"/admin/post
       .lean(),
     BlogPost.countDocuments(filter),
   ]);
+  const [usedKeys, pendingAi] = isEditor
+    ? await Promise.all([
+        BlogPost.distinct("translationKey"),
+        BlogPost.distinct("translationKey", { source: "ai", status: "draft" }),
+      ])
+    : [[], []];
+  const nextTopic = blogTopics.find((t) => !t.requires && !usedKeys.includes(t.key));
   const totalPages = Math.max(1, Math.ceil(total / PER_PAGE));
   const qs = (p: number) => {
     const params = new URLSearchParams();
@@ -87,6 +98,12 @@ export default async function PostsPage({ searchParams }: PageProps<"/admin/post
         <p role="status" className="bg-success/10 text-success mb-4 rounded-xl px-4 py-3 text-sm">
           Post deleted.
         </p>
+      ) : null}
+      {isEditor ? (
+        <AiDraftPanel
+          nextTopic={nextTopic ? (nextTopic.en ?? nextTopic.sl)!.title : null}
+          pending={pendingAi.length}
+        />
       ) : null}
       <form
         method="get"

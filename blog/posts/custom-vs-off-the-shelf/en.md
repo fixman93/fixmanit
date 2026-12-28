@@ -6,7 +6,6 @@ seoTitle: Custom Software vs Off-the-Shelf: How to Decide
 seoDescription: When to buy, when to build and when to combine both. A practical framework for comparing fit, total cost, risk and ownership before you commit.
 category: custom-software
 tags: Custom software, Build vs buy, Software strategy
-publishAt: 2027-01-05T08:20:00+01:00
 ---
 
 **Short answer:** buy off-the-shelf software when your process is standard and a product already covers most of it. Build custom software when the process is what sets your business apart, when you are bending your operations around a tool that does not fit, or when integrations and licence costs have become harder to manage than the problem itself. Many companies end up in between: a standard product for the commodity work, and a smaller custom layer where it matters.

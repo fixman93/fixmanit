@@ -271,6 +271,7 @@ try {
       seoDescription: p.seoDescription,
       noIndex: p.noIndex,
       readingTime: p.readingTime,
+      source: "import",
       updatedAt: now,
     };
     if (existing) {

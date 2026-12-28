@@ -6,7 +6,6 @@ seoTitle: Kako izbrati podjetje za razvoj programske opreme
 seoDescription: Vprašanja za razvojno podjetje pred podpisom pogodbe: ekipa, proces, ocene, kakovost, lastništvo kode, podpora in opozorilni znaki, na katere bodite pozorni.
 category: working-with-developers
 tags: Zunanji razvoj, Izbira ponudnika, Vodenje projektov
-publishAt: 2027-01-05T08:10:00+01:00
 ---
 
 **Kratek odgovor:** podjetje za razvoj programske opreme izberite po tem, kako dela, ne le po tem, kaj je že razvilo. Iščite partnerja, ki vas najprej vpraša o poslovnih ciljih in šele nato govori o tehnologiji, vam pove, kdo bo dejansko delal na projektu, pojasni, kako ocenjuje delo in poroča o napredku, ter vam zagotovi polno lastništvo kode. Sodelovanje nato preizkusite na manjšem, plačanem prvem koraku, preden se zavežete celotnemu projektu.

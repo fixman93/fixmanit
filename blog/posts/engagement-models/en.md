@@ -6,7 +6,6 @@ seoTitle: Fixed Price vs Time and Materials vs Dedicated Team
 seoDescription: How fixed price, time and materials and dedicated team models work, who carries the risk in each and how to choose the right one for your software project.
 category: working-with-developers
 tags: Software outsourcing, Pricing models, Dedicated developers
-publishAt: 2027-01-05T08:00:00+01:00
 ---
 
 **Short answer:** choose **fixed price** when the scope is small, clear and unlikely to change. Choose **time and materials** when you know the goal but expect to learn and adjust along the way, which is the case for most new products. Choose a **dedicated team** when you need ongoing development capacity for a product that will keep evolving. Many projects combine them, for example a fixed-price discovery phase followed by time and materials development.

@@ -38,6 +38,10 @@ const BlogPostSchema = new Schema(
     noIndex: { type: Boolean, default: false },
     noFollow: { type: Boolean, default: false },
     readingTime: { type: Number, default: 1 },
+    // Where the post came from: written in the admin, imported from blog/posts, or drafted by the AI cron.
+    source: { type: String, enum: ["manual", "import", "ai"], default: "manual" },
+    // Points the reviewer should check before publishing (filled by the AI cron).
+    reviewNotes: { type: String, maxlength: 4000, default: "" },
   },
   { timestamps: true },
 );

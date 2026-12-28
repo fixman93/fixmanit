@@ -6,7 +6,6 @@ seoTitle: Programska oprema po meri ali gotova rešitev?
 seoDescription: Kdaj kupiti, kdaj razviti in kdaj združiti oboje. Praktičen okvir za primerjavo ustreznosti, skupnih stroškov, tveganj in lastništva pred odločitvijo.
 category: custom-software
 tags: Programska oprema po meri, Razvoj ali nakup, Digitalna strategija
-publishAt: 2027-01-05T08:20:00+01:00
 ---
 
 **Kratek odgovor:** gotovo programsko opremo kupite, ko je vaš proces standarden in ga obstoječ izdelek pokrije v večji meri. Programsko opremo po meri razvijte, ko je proces tisto, kar vaše podjetje loči od konkurence, ko se poslovanje prilagaja orodju, ki vam ne ustreza, ali ko so povezave med sistemi in stroški licenc postali večji problem od tega, kar bi morali reševati. Veliko podjetij pristane nekje vmes: standardni izdelek za rutinsko delo in manjši del po meri tam, kjer šteje.

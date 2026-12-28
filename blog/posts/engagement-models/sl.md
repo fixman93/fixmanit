@@ -6,7 +6,6 @@ seoTitle: Fiksna cena ali obračun po urah? Modeli sodelovanja
 seoDescription: Kako delujejo fiksna cena, obračun po porabljenem času in namenska ekipa, kdo pri posameznem modelu nosi tveganje in kako izbrati pravega za vaš projekt.
 category: working-with-developers
 tags: Zunanji razvoj, Modeli obračuna, Namenski razvijalci
-publishAt: 2027-01-05T08:00:00+01:00
 ---
 
 **Kratek odgovor:** **fiksno ceno** izberite, ko je obseg majhen, jasen in se verjetno ne bo spreminjal. **Obračun po porabljenem času** (time and materials) izberite, ko poznate cilj, a pričakujete, da se boste med potjo učili in prilagajali, kar velja za večino novih izdelkov. **Namensko ekipo** izberite, ko potrebujete stalne razvojne zmogljivosti za izdelek, ki se bo še razvijal. Veliko projektov modele kombinira, na primer analiza po fiksni ceni in nato razvoj po porabljenem času.

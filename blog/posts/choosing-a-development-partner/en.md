@@ -6,7 +6,6 @@ seoTitle: How to Choose a Software Development Company
 seoDescription: The questions to ask a software development company before you sign: team, process, estimates, quality, code ownership, support and red flags to watch for.
 category: working-with-developers
 tags: Software outsourcing, Choosing a vendor, Project management
-publishAt: 2027-01-05T08:10:00+01:00
 ---
 
 **Short answer:** choose a software development company by how it works, not only by what it has built. Look for a partner that asks about your business goals before talking about technology, tells you who will actually work on your project, explains how it estimates and reports progress, and gives you full ownership of the code. Then test the collaboration on a small, paid first step before committing to the whole project.

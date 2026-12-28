@@ -39,100 +39,86 @@ Svaki članak mora imati:
 | `automation-and-ai`       | Automation and AI       | Avtomatizacija in umetna inteligenca |
 | `hospitality-tech`        | Hospitality technology  | Tehnologija za gostinstvo            |
 
-## Kalendar objava
+## Plan za sljedeće 2 godine
 
-Start bloga su tri članka odjednom, jer prazan blog s jednim člankom ne izgleda dobro. Nakon toga ide novi članak svakih 4–5 dana, uvijek radnim danom u 8:00. Svaki članak ima EN i SL verziju, osim ako nije drugačije navedeno.
+Svakih 4 dana izlazi jedna tema na EN i SL, što je oko 90 tema godišnje. Plan se oslanja na tri principa:
 
-Ključne fraze su polazna točka. Nakon prvog mjeseca provjeravamo ih u Google Search Consoleu (stvarni upiti) i po potrebi mijenjamo teme.
+1. **Tematski autoritet.** Google i AI alati preporučuju izvore koji temu pokrivaju u širinu i dubinu, a ne pojedinačne članke. Zato su teme podijeljene u 12 skupina, a svaka skupina pokriva jednu uslugu ili temu iz više kutova. Članci se međusobno linkaju i svi vode na stranicu usluge.
+2. **Jedna tema, jedan upit.** Svaka tema ima svoju glavnu ključnu frazu po jeziku i nijedna se ne ponavlja. Kad dva članka ciljaju isti upit, natječu se jedan s drugim i oba lošije rangiraju.
+3. **Iskustvo i točnost.** Ništa izmišljeno, pravne tvrdnje se provjeravaju, a tvoji primjeri iz prakse dodaju ono što konkurencija i AI ne mogu prepisati.
 
-| #   | Datum      | Kategorija              | Tema                                                                 | Ključna fraza EN / SL                                                               | Usluga za CTA                    | Status         |
-| --- | ---------- | ----------------------- | -------------------------------------------------------------------- | ----------------------------------------------------------------------------------- | -------------------------------- | -------------- |
-| 1   | 2027-01-05 | custom-software         | Custom software vs off-the-shelf: how to decide                      | custom software vs off the shelf / programska oprema po meri                        | custom-software-development      | ✅ napisano    |
-| 2   | 2027-01-05 | working-with-developers | How to choose a software development company                         | how to choose a software development company / podjetje za razvoj programske opreme | software-consulting              | ✅ napisano    |
-| 3   | 2027-01-05 | working-with-developers | Fixed price vs time and materials vs dedicated team                  | fixed price vs time and materials / fiksna cena ali obračun po urah                 | dedicated-developers             | ✅ napisano    |
-| 4   | 2027-01-08 | custom-software         | How much does custom software cost? What drives the price            | custom software development cost / cena razvoja programske opreme                   | custom-software-development      | ⏳ čeka cijene |
-| 5   | 2027-01-14 | web-and-mobile          | MVP: how to scope a first version worth building                     | mvp development / razvoj MVP                                                        | web-application-development      | planirano      |
-| 6   | 2027-01-18 | web-and-mobile          | Website vs web application: which one do you need?                   | web app vs website / spletna aplikacija ali spletna stran                           | web-application-development      | planirano      |
-| 7   | 2027-01-22 | automation-and-ai       | Business process automation for SMEs: where to start                 | business process automation / avtomatizacija poslovnih procesov                     | business-automation              | planirano      |
-| 8   | 2027-01-27 | hospitality-tech        | Restaurant online ordering: own system vs delivery platforms         | restaurant online ordering system / spletno naročanje za restavracije               | industries/restaurant-management | planirano      |
-| 9   | 2027-02-01 | web-and-mobile          | Native, cross-platform or PWA: how to build a mobile app             | react native vs flutter vs native / razvoj mobilne aplikacije                       | mobile-app-development           | planirano      |
-| 10  | 2027-02-05 | automation-and-ai       | Adding AI to business software: use cases, costs and risks           | ai integration for business / umetna inteligenca v podjetju                         | business-automation              | planirano      |
-| 11  | 2027-02-10 | working-with-developers | How to write a software brief developers can estimate                | software requirements document / specifikacija zahtev                               | software-consulting              | planirano      |
-| 12  | 2027-02-15 | hospitality-tech        | Shift scheduling and HR software for hospitality teams               | staff scheduling software restaurant / razporejanje zaposlenih v gostinstvu         | industries/hospitality           | planirano      |
-| 13  | 2027-02-19 | custom-software         | GDPR in custom software: what to build in from day one               | gdpr software development / GDPR in programska oprema                               | custom-software-development      | planirano      |
-| 14  | 2027-02-23 | web-and-mobile          | European Accessibility Act: what it means for your website and app   | european accessibility act / evropski akt o dostopnosti                             | web-application-development      | planirano ⚠    |
-| 15  | 2027-03-01 | automation-and-ai       | Connecting your systems: ERP, accounting, webshop and APIs           | system integration / povezovanje poslovnih sistemov                                 | business-automation              | planirano      |
-| 16  | 2027-03-04 | custom-software         | Legacy software: rewrite, refactor or replace?                       | legacy system modernization / posodobitev zastarele programske opreme               | software-consulting              | planirano      |
-| 17  | 2027-03-09 | working-with-developers | Nearshore software development in Slovenia: what to expect (samo EN) | nearshore software development slovenia                                             | dedicated-developers             | planirano      |
-| 18  | 2027-03-12 | working-with-developers | Who owns the code? IP and handover in software contracts             | who owns source code / lastništvo izvorne kode                                      | software-consulting              | planirano ⚠    |
-| 19  | 2027-03-18 | custom-software         | Software maintenance after launch: what it includes                  | software maintenance and support / vzdrževanje programske opreme                    | custom-software-development      | planirano      |
-| 20  | 2027-03-22 | hospitality-tech        | Digitalising a restaurant or hotel: a practical roadmap              | hospitality digital transformation / digitalizacija gostinstva                      | industries/hospitality           | planirano      |
+| Razdoblje     | Fokus                                                                                                                                  |
+| ------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| Mjeseci 1–6   | Temelji: po 3–4 teme iz svake skupine (odluke o softveru, izbor partnera, MVP, automatizacija, gostinstvo, AI, GDPR, troškovi).        |
+| Mjeseci 7–12  | Dubina: ostatak banke, uključujući lokalne teme (e-računi, davčno potrjevanje, poticaji, Maribor) i teme koje traže tvoje cijene.      |
+| Mjeseci 13–18 | Kraj banke, a zatim teme koje cron predlaže sam. Prema podacima iz Search Consolea dodajemo teme za upite za koje se već pojavljujemo. |
+| Mjeseci 19–24 | Uz nove teme i osvježavanje: članke starije od 12 mjeseci s najviše prikaza ažuriramo (nove informacije, bolji odgovori).              |
 
-⚠ = sadrži pravne ili regulatorne tvrdnje koje treba provjeriti u službenim izvorima prije objave.
+## Banka tema
 
-**Rezerva za sljedeći ciklus:**
+Sve teme su u [src/content/blog-topics.ts](../src/content/blog-topics.ts): **129 tema u 12 skupina**, dovoljno za oko godinu i pol. Cron uzima teme redom, po jednu iz svake skupine, pa uzastopni članci pokrivaju različite usluge.
 
-- Davčno potrjevanje računov i e-računi: što mora podržavati vaš softver (samo SL; provjeriti rokove za obvezne B2B e-račune)
-- Digitalizacijski poticaji za MSP u Sloveniji (provjeriti aktualne natječaje)
-- Internal tools: kada se isplati vlastiti alat za tim
-- Kako pripremiti tvrtku za uvođenje novog sustava (change management)
-- Offline-first mobilne aplikacije za terenski rad
-- Sigurnost web aplikacija: osnovna lista za naručitelje
+| Skupina                   | Broj tema | Vodi na uslugu                     |
+| ------------------------- | --------- | ---------------------------------- |
+| Programska oprema po meri | 13        | Custom software, Consulting        |
+| Sodelovanje z razvijalci  | 13        | Consulting, Dedicated developers   |
+| Spletne aplikacije        | 13        | Web applications                   |
+| Avtomatizacija            | 12        | Business automation                |
+| Gostinstvo                | 13        | Hospitality, Restaurants, Foodnesi |
+| Mobilne aplikacije        | 11        | Mobile apps                        |
+| Umetna inteligenca        | 11        | Business automation                |
+| Kadri i HR (FixmanHR)     | 9         | FixmanHR                           |
+| Sigurnost i GDPR          | 10        | Custom software, Consulting        |
+| Razvoj proizvoda          | 10        | Web, Consulting                    |
+| Slovenija (lokalno)       | 8         | Automation, Consulting             |
+| Troškovi i budžet         | 6         | Consulting, Web, Mobile            |
 
-## Kako se objavljuje
+- **25 tema s pravnim ili regulatornim tvrdnjama** označeno je za provjeru (`factCheck`). Uz te skice dobiješ popis tvrdnji koje treba provjeriti.
+- **3 teme čekaju tvoje cijene** (`requires`): koliko košta softver po mjeri, web aplikacija i mobilna aplikacija. Cron ih preskače dok ne dobijem okvirne cijene.
+- **Kad se banka potroši**, cron sam predloži novu temu: dobije popis svih postojećih tema i članaka, a prijedlog koji je previše sličan nekoj postojećoj odbija i traži drugi.
 
-Članci su Markdown datoteke u repozitoriju, pa se svaka izmjena vidi i pregledava kroz git:
+Kako se sprječavaju duplikati:
 
-```
-blog/
-  PLAN.md                 ovaj plan
-  categories.json         kategorije (EN/SL nazivi)
-  posts/<ključ>/en.md     engleska verzija
-  posts/<ključ>/sl.md     slovenska verzija (isti <ključ> povezuje prijevode)
-```
+1. Svaka tema ima trajan ključ (`key`). Cron uzima samo temu čiji ključ još nema nijedan članak, bez obzira je li skica ili objavljen.
+2. Ključne fraze u banci su jedinstvene, što se provjerava prije svakog pokretanja.
+3. Claude kod pisanja dobije popis svih postojećih članaka, s uputom da ne ponavlja njihov sadržaj i da linka na objavljene.
+4. Slug je jedinstven po jeziku.
 
-Zaglavlje svake datoteke:
+Ako skicu obrišeš, tema se vraća u red i cron je drugi put piše ispočetka.
 
-```
----
-title: Puni naslov članka
-slug: url-clanka
-excerpt: Sažetak za popis članaka (do 400 znakova)
-seoTitle: Naslov za Google (do 51 znak)
-seoDescription: Meta opis (do 160 znakova)
-category: custom-software
-tags: Tag jedan, Tag dva
-publishAt: 2027-01-08T08:00:00+01:00
----
-```
+## Kako radi cron
 
-Naredbe:
+Cron radi unutar Vercela (Vercel Cron Jobs), bez posebnog servera:
 
-```bash
-npm run blog:import                       # provjera bez upisivanja: što bi se dodalo
-npm run blog:import -- --apply            # upiše nove članke u bazu
-npm run blog:import -- --apply --update   # i prepiše postojeće (nakon izmjene teksta)
-```
+1. Vercel u 6:00 UTC (7:00 po našem vremenu) 1., 5., 9., 13., 17., 21., 25. i 29. u mjesecu pozove `/api/cron/draft-post`. Raspored je u `vercel.json`.
+2. Ruta provjerava `CRON_SECRET`, uzme sljedeću temu i preko Claude API-ja (Claude Opus 5.5) paralelno napiše EN i SL verziju. Traje oko 2–3 minute.
+3. Članci se spremaju kao **skice**: ništa nije javno.
+4. Na `CONTACT_NOTIFICATION_EMAIL` (ili `BLOG_REVIEW_EMAIL`) stiže email s linkovima na pregled i popisom tvrdnji za provjeru.
+5. **Ti pregledaš i objaviš.** Admin → Posts → Preview: napomene za provjeru vidiš na vrhu, samo ti. Ako je sve u redu, klikni Publish.
 
-Članak s budućim `publishAt` ostaje skriven do tog trenutka, a zatim se sam pojavi na blogu, u sitemapu i RSS-u (unutar 15 minuta). Za samo objavljivanje cron nije potreban. Članak bez `publishAt` uvozi se kao skica i objavljuje se ručno u adminu.
+Zaštite:
 
-Napomena: ako članak naknadno uređuješ u adminu, a zatim pokreneš `--update`, verzija iz datoteke prepisuje izmjene iz admina. Izvor istine je datoteka.
+- Ako 3 teme već čekaju pregled, cron ne piše nove, da se skice ne gomilaju.
+- Dva pokretanja u razmaku manjem od 3 dana ne prave dvije teme.
+- Nikad se ne pokreću dva pisanja istovremeno.
 
-## Automatizacija (cron)
+Za skicu odmah, bez čekanja crona: Admin → Posts → **Write next draft now**.
 
-Objavljivanje je već automatsko preko `publishAt`. Cron služi samo za **pisanje** novih članaka. Predlažem:
+Trošak: jedna tema na dva jezika je oko 0,30–0,60 USD na Claude API-ju, odnosno oko 30–50 USD godišnje uz ovaj ritam. Točan trošak vidiš na console.anthropic.com.
 
-1. **Zakazani Claude zadatak** svakih 4 dana: pročita ovaj plan, napiše sljedeću temu (EN + SL), provjeri je skriptom i otvori **pull request** na GitHubu.
-2. **Ti pregledaš PR** (5–10 minuta: točnost, ton, ništa izmišljeno) i spojiš ga.
-3. **GitHub Action** na spajanje u `main` pokrene `npm run blog:import -- --apply` s `MONGODB_URI` iz GitHub Secrets, pa članak čeka svoj `publishAt`.
+Postojeći ručni put i dalje radi: Markdown datoteke u `blog/posts/` i `npm run blog:import`, za članke koje pišeš sam ili ovdje sa mnom.
 
-Zašto s pregledom, a ne potpuno automatski:
+## Kako pregledati AI skicu (5–10 minuta)
 
-- Članci izlaze pod imenom tvrtke.
-- Googleova pravila kažnjavaju masovno generiran sadržaj bez dodane vrijednosti.
-- Tvoje iskustvo i primjeri iz prakse su ono što članak čini boljim od konkurencije, i za Google i za AI.
+- [ ] Je li **kratak odgovor** na početku stvarno odgovor na pitanje iz naslova?
+- [ ] Ima li išta **izmišljeno**: brojke, klijenti, rezultati, tvrdnje o FIXMAN-u?
+- [ ] Jesu li **tvrdnje iz napomena** točne? Za pravne teme provjeri službeni izvor.
+- [ ] Zvuči li **slovenski** prirodno? Ako ne, popravi u editoru.
+- [ ] Možeš li dodati **jednu rečenicu iz vlastitog iskustva**? To najviše podiže kvalitetu, i za Google i za AI.
+- [ ] Ima li članak **naslovnu sliku** (upload u editoru)?
+- [ ] Objavi **obje jezične verzije**.
 
-Do postavljanja crona najjednostavnije je da odjednom napišem 4–6 članaka unaprijed s datumima iz kalendara.
+Ako tema ne valja, obriši obje skice. Ako želiš da se tema nikad ne vrati, javi mi da je uklonim iz banke.
 
 ## Tehnički koraci za Google i AI tražilice
 
@@ -142,7 +128,7 @@ Prije starta bloga:
 - [ ] **Google Search Console**: verificirati domenu i poslati `https://fixmanit.com/sitemap.xml`.
 - [ ] **Bing Webmaster Tools**: verificirati (može uvoz iz Search Consolea) i poslati sitemap. ChatGPT i Copilot se u pretraživanju jako oslanjaju na Bingov indeks.
 - [ ] **Profil autora** (Admin → Account): pravo ime, funkcija, kratka biografija i LinkedIn. Sada je autor "Fixman" bez opisa. Google i AI daju veću težinu sadržaju s prepoznatljivim stručnim autorom.
-- [ ] **Podaci tvrtke** (Admin → Settings): adresa, matični broj, PDV broj, LinkedIn. Ulaze u strukturirane podatke o organizaciji.
+- [x] **Podaci tvrtke**: naziv, adresa, matični i davčni broj su u kodu. U Admin → Settings dodaj još LinkedIn i telefon.
 
 Nakon starta:
 
@@ -164,7 +150,6 @@ Prvi rezultati na Googleu obično dolaze nakon 2–4 mjeseca redovnog objavljiva
 
 ## Što trebaš potvrditi
 
-1. **Cijene za članak #4**: okvirni rasponi po veličini projekta (npr. manji alat, srednja web aplikacija, veći sustav) i dnevna ili satna cijena, ako ih želiš javno.
-2. **Autor**: tko potpisuje članke (ime, funkcija, LinkedIn).
-3. **Primjeri iz prakse**: 1–2 rečenice iskustva po temi (bez imena klijenata, ako ne smiju biti javna). To najviše podiže kvalitetu.
-4. **Ritam**: svakih 4–5 dana s EN i SL verzijom je oko 14 tekstova mjesečno. Ako je pregled previše posla, SL verzije mogu ići za temama koje su važne lokalno.
+1. **Okvirne cijene** za tri blokirane teme (softver po mjeri, web aplikacija, mobilna aplikacija): rasponi po veličini projekta, ako ih želiš javno. Upišem ih u `facts`, pa ih cron koristi.
+2. **Autor**: tko potpisuje članke (ime, funkcija, LinkedIn). Postavi `BLOG_AUTHOR_EMAIL` na Vercelu ako to nije prvi admin.
+3. **Primjeri iz prakse**: kad imaš iskustvo vezano uz neku temu iz banke, javi mi 1–2 rečenice. Upišem ih u `facts` te teme.
