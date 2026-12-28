@@ -4,7 +4,7 @@ import type { Dictionary } from "@/i18n/get-dictionary";
 import type { PublicSettings } from "@/data/settings";
 import { getServices } from "@/content";
 import { localePath } from "@/lib/seo";
-import { siteConfig } from "@/lib/site";
+import { siteConfig, taxIdLabel } from "@/lib/site";
 import { Container } from "@/components/ui/container";
 import { Logo } from "@/components/site/logo";
 import { LocaleSwitcher } from "@/components/site/locale-switcher";
@@ -147,8 +147,18 @@ export function SiteFooter({
         <Container className="text-muted flex flex-col items-start justify-between gap-4 py-6 text-xs sm:flex-row sm:items-center">
           <p>
             © {year} {siteConfig.legalName}. {t.footer.rights}
-            {settings.vatId ? <span> · ID DDV: {settings.vatId}</span> : null}
-            {settings.registrationNumber ? <span> · MŠ: {settings.registrationNumber}</span> : null}
+            {settings.vatId ? (
+              <span>
+                {" "}
+                · {taxIdLabel(settings.vatId, locale, true)}: {settings.vatId}
+              </span>
+            ) : null}
+            {settings.registrationNumber ? (
+              <span>
+                {" "}
+                · {locale === "sl" ? "MŠ" : "Reg. no."}: {settings.registrationNumber}
+              </span>
+            ) : null}
           </p>
           <LocaleSwitcher current={locale} label={t.nav.language} />
         </Container>

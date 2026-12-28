@@ -263,7 +263,7 @@ export function SettingsForm({
             </div>
             <Field
               name="vatId"
-              label="VAT ID (ID za DDV)"
+              label="Tax number, or VAT ID with SI prefix (davčna številka / ID za DDV)"
               errors={s.errors}
               defaultValue={v.vatId}
             />

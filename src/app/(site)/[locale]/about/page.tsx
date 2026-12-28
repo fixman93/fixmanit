@@ -3,7 +3,7 @@ import { resolveLocale } from "@/i18n/params";
 import { getDictionary } from "@/i18n/get-dictionary";
 import { getSettings } from "@/data/settings";
 import { buildMetadata } from "@/lib/seo";
-import { siteConfig } from "@/lib/site";
+import { siteConfig, taxIdLabel } from "@/lib/site";
 import { Container, Section, SectionHeading } from "@/components/ui/container";
 import { PageHero } from "@/components/site/page-hero";
 import { ProcessSteps } from "@/components/site/process-steps";
@@ -38,7 +38,7 @@ export default async function AboutPage({ params }: PageProps<"/[locale]/about">
         .filter(Boolean)
         .join(", "),
     },
-    { label: locale === "sl" ? "ID za DDV" : "VAT ID", value: settings.vatId },
+    { label: taxIdLabel(settings.vatId, locale), value: settings.vatId },
     {
       label: locale === "sl" ? "Matična številka" : "Registration no.",
       value: settings.registrationNumber,

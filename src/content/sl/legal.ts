@@ -7,13 +7,13 @@ export const privacyPolicy: LegalDocument = {
   title: "Politika zasebnosti",
   updated: "2026-12-22",
   intro: [
-    "Ta politika zasebnosti pojasnjuje, kako FIXMAN d.o.o. (»FIXMAN«, »mi«) obdeluje osebne podatke, ko obiščete fixmanit.com ali nas kontaktirate. Osebne podatke obdelujemo v skladu s Splošno uredbo o varstvu podatkov (EU) 2016/679 (GDPR) in Zakonom o varstvu osebnih podatkov (ZVOP-2).",
+    "Ta politika zasebnosti pojasnjuje, kako FIXMAN, IT storitve in poslovno svetovanje, d.o.o. (»FIXMAN«, »mi«) obdeluje osebne podatke, ko obiščete fixmanit.com ali nas kontaktirate. Osebne podatke obdelujemo v skladu s Splošno uredbo o varstvu podatkov (EU) 2016/679 (GDPR) in Zakonom o varstvu osebnih podatkov (ZVOP-2).",
   ],
   sections: [
     {
       title: "1. Upravljavec",
       body: [
-        "Upravljavec vaših osebnih podatkov je družba FIXMAN d.o.o., registrirana v Republiki Sloveniji. Kontaktni podatki so navedeni na koncu te politike. Za vsa vprašanja glede osebnih podatkov nam lahko pišete na tam navedeni e-naslov.",
+        "Upravljavec vaših osebnih podatkov je družba FIXMAN, IT storitve in poslovno svetovanje, d.o.o., Ulica Vita Kraigherja 5, 2000 Maribor, Slovenija, matična številka 7378289000. Kontaktni podatki so navedeni na koncu te politike. Za vsa vprašanja glede osebnih podatkov nam lahko pišete na tam navedeni e-naslov.",
       ],
     },
     {
@@ -96,7 +96,7 @@ export const termsAndConditions: LegalDocument = {
   title: "Splošni pogoji uporabe",
   updated: "2026-12-22",
   intro: [
-    "Ti pogoji urejajo uporabo spletne strani fixmanit.com, ki jo upravlja FIXMAN d.o.o. Z uporabo spletne strani sprejemate te pogoje. Storitve razvoja programske opreme in svetovanja se izvajajo na podlagi ločenih pisnih pogodb, ki imajo prednost pred temi pogoji.",
+    "Ti pogoji urejajo uporabo spletne strani fixmanit.com, ki jo upravlja FIXMAN, IT storitve in poslovno svetovanje, d.o.o. (»FIXMAN«). Z uporabo spletne strani sprejemate te pogoje. Storitve razvoja programske opreme in svetovanja se izvajajo na podlagi ločenih pisnih pogodb, ki imajo prednost pred temi pogoji.",
   ],
   sections: [
     {

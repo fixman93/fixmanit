@@ -25,7 +25,12 @@ export function organizationJsonLd(settings: PublicSettings): Json {
     logo: absoluteUrl("/icon.svg"),
     email: settings.contactEmail || undefined,
     telephone: settings.phone || undefined,
-    vatID: settings.vatId || undefined,
+    ...(settings.vatId
+      ? /^SI/i.test(settings.vatId)
+        ? { vatID: settings.vatId }
+        : { taxID: settings.vatId }
+      : {}),
+    ...(settings.registrationNumber ? { identifier: settings.registrationNumber } : {}),
     address: hasAddress
       ? {
           "@type": "PostalAddress",

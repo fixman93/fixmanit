@@ -1,0 +1,42 @@
+[
+  {
+    "slug": "custom-software",
+    "name": { "en": "Custom software", "sl": "Programska oprema po meri" },
+    "description": {
+      "en": "Planning, building and running software made for how your business works.",
+      "sl": "Načrtovanje, razvoj in vzdrževanje programske opreme, prilagojene vašemu poslovanju."
+    }
+  },
+  {
+    "slug": "working-with-developers",
+    "name": { "en": "Working with developers", "sl": "Sodelovanje z razvijalci" },
+    "description": {
+      "en": "Choosing a development partner, contracts, engagement models and project briefs.",
+      "sl": "Izbira razvojnega partnerja, pogodbe, modeli sodelovanja in priprava projektov."
+    }
+  },
+  {
+    "slug": "web-and-mobile",
+    "name": { "en": "Web and mobile apps", "sl": "Spletne in mobilne aplikacije" },
+    "description": {
+      "en": "Decisions and practices for web applications, mobile apps and MVPs.",
+      "sl": "Odločitve in dobre prakse pri spletnih aplikacijah, mobilnih aplikacijah in MVP-jih."
+    }
+  },
+  {
+    "slug": "automation-and-ai",
+    "name": { "en": "Automation and AI", "sl": "Avtomatizacija in umetna inteligenca" },
+    "description": {
+      "en": "Automating business processes, integrating systems and using AI responsibly.",
+      "sl": "Avtomatizacija poslovnih procesov, povezovanje sistemov in odgovorna raba umetne inteligence."
+    }
+  },
+  {
+    "slug": "hospitality-tech",
+    "name": { "en": "Hospitality technology", "sl": "Tehnologija za gostinstvo" },
+    "description": {
+      "en": "Software for restaurants, hotels and hospitality teams.",
+      "sl": "Programska oprema za restavracije, hotele in gostinske ekipe."
+    }
+  }
+]

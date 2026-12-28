@@ -2,7 +2,7 @@ import type { Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/get-dictionary";
 import type { LegalDocument } from "@/content/types";
 import type { PublicSettings } from "@/data/settings";
-import { siteConfig } from "@/lib/site";
+import { siteConfig, taxIdLabel } from "@/lib/site";
 import { formatDate } from "@/lib/utils";
 import { Container, Section } from "@/components/ui/container";
 import { PageHero } from "@/components/site/page-hero";
@@ -73,7 +73,7 @@ export function LegalPage({
               {settings.vatId ? (
                 <>
                   <br />
-                  {locale === "sl" ? "ID za DDV" : "VAT ID"}: {settings.vatId}
+                  {taxIdLabel(settings.vatId, locale)}: {settings.vatId}
                 </>
               ) : null}
               {settings.registrationNumber ? (

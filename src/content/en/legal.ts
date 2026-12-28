@@ -7,13 +7,13 @@ export const privacyPolicy: LegalDocument = {
   title: "Privacy Policy",
   updated: "2026-12-22",
   intro: [
-    'This privacy policy explains how FIXMAN d.o.o. ("FIXMAN", "we", "us") processes personal data when you visit fixmanit.com or contact us. We process personal data in accordance with the General Data Protection Regulation (EU) 2016/679 (GDPR) and the applicable Slovenian data protection legislation (ZVOP-2).',
+    'This privacy policy explains how FIXMAN, IT storitve in poslovno svetovanje, d.o.o. ("FIXMAN", "we", "us") processes personal data when you visit fixmanit.com or contact us. We process personal data in accordance with the General Data Protection Regulation (EU) 2016/679 (GDPR) and the applicable Slovenian data protection legislation (ZVOP-2).',
   ],
   sections: [
     {
       title: "1. Data controller",
       body: [
-        "The controller of your personal data is FIXMAN d.o.o., a company registered in the Republic of Slovenia. Our contact details are listed at the end of this policy. For any question about personal data, you can contact us at the email address provided there.",
+        "The controller of your personal data is FIXMAN, IT storitve in poslovno svetovanje, d.o.o., Ulica Vita Kraigherja 5, 2000 Maribor, Slovenia, registration number 7378289000. Our contact details are listed at the end of this policy. For any question about personal data, you can contact us at the email address provided there.",
       ],
     },
     {
@@ -96,7 +96,7 @@ export const termsAndConditions: LegalDocument = {
   title: "Terms and Conditions",
   updated: "2026-12-22",
   intro: [
-    "These terms govern your use of the website fixmanit.com, operated by FIXMAN d.o.o. By using the website you accept these terms. Software development and consulting services are provided under separate written agreements, which take precedence over these terms.",
+    "These terms govern your use of the website fixmanit.com, operated by FIXMAN, IT storitve in poslovno svetovanje, d.o.o. By using the website you accept these terms. Software development and consulting services are provided under separate written agreements, which take precedence over these terms.",
   ],
   sections: [
     {
