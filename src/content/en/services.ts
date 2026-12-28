@@ -159,10 +159,10 @@ export const services: ServiceContent[] = [
     name: "Web Application Development",
     summary:
       "Fast, secure web applications and SaaS platforms built with modern, proven technology.",
-    seoTitle: "Web Application Development | React & Next.js Experts",
+    seoTitle: "Custom Web Application Development in Slovenia",
     seoDescription:
-      "We build fast, secure web applications and SaaS platforms with React, Next.js and TypeScript, from customer portals to complex multi-tenant products.",
-    h1: "Web application development with React, Next.js and TypeScript",
+      "Custom web application development: customer portals, booking systems, dashboards and SaaS platforms, built in Slovenia for businesses across the EU.",
+    h1: "Custom web application development: fast, secure and easy to use",
     intro: [
       "A web application is often the main way customers, partners and employees interact with your business. It has to load quickly, work on any device, stay secure and remain easy to change as requirements evolve.",
       "We design and build web applications such as customer portals, SaaS platforms, dashboards and booking systems, using a modern TypeScript stack that is fast for users and maintainable for developers.",
@@ -305,8 +305,8 @@ export const services: ServiceContent[] = [
     summary: "Cross-platform iOS and Android apps that share logic with your web platform.",
     seoTitle: "Mobile App Development for iOS & Android",
     seoDescription:
-      "Cross-platform mobile app development for iOS and Android with React Native. One codebase, native performance and tight integration with your web platform.",
-    h1: "Mobile app development for iOS and Android",
+      "Mobile app development for iOS and Android, from idea to App Store and Google Play release. One codebase, a native feel and integration with your systems.",
+    h1: "Mobile app development for iOS and Android, from idea to store release",
     intro: [
       "Your customers and employees carry their phones everywhere. A well-built mobile app puts your service in their pocket, whether that is booking a table, checking a shift schedule or reserving a discounted meal before closing time.",
       "We build cross-platform mobile apps with React Native, so iOS and Android share one codebase while still delivering a native look, feel and performance. When your business also has a web platform, the app can share business logic and APIs with it.",

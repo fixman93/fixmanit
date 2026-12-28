@@ -74,6 +74,10 @@ const S = {
   restaurants: "/industries/restaurant-management",
   fixmanhr: "/projects/fixmanhr",
   foodnesi: "/projects/foodnesi",
+  website: "/services/website-development",
+  maintenance: "/services/software-maintenance",
+  uiux: "/services/ui-ux-design",
+  seo: "/services/seo-optimization",
 } as const;
 
 const customSoftware: BlogTopic[] = [
@@ -114,14 +118,14 @@ const customSoftware: BlogTopic[] = [
   topic(
     "software-maintenance",
     "custom-software",
-    S.custom,
+    S.maintenance,
     [
       "Software maintenance after launch: what it includes and why it matters",
-      "software maintenance and support",
+      "software maintenance agreement",
     ],
     [
       "Vzdrževanje programske opreme po uvedbi: kaj vključuje in zakaj je pomembno",
-      "vzdrževanje programske opreme",
+      "pogodba o vzdrževanju programske opreme",
     ],
     "Corrective, adaptive, preventive and evolutive maintenance; security updates; what a maintenance agreement should define; risks of skipping it.",
   ),
@@ -591,7 +595,7 @@ const mobileApps: BlogTopic[] = [
   topic(
     "mobile-app-maintenance",
     "web-and-mobile",
-    S.mobile,
+    S.maintenance,
     ["Keeping a mobile app alive: updates, OS changes and maintenance", "mobile app maintenance"],
     [
       "Vzdrževanje mobilne aplikacije: posodobitve in nove različice sistemov",
@@ -1460,7 +1464,175 @@ const costs: BlogTopic[] = [
   ),
 ];
 
+// Commercial-intent clusters: people looking for someone to build, fix or promote
+// their website or app. They come first in the rotation.
+
+const websites: BlogTopic[] = [
+  topic(
+    "website-price-factors",
+    "web-and-mobile",
+    S.website,
+    ["How much does a business website cost, and what drives the price?", "business website cost"],
+    [
+      "Koliko stane izdelava spletne strani in od česa je odvisna cena?",
+      "cena izdelave spletne strani",
+    ],
+    "Price drivers (pages, languages, content, design, features, CMS, maintenance), cheap vs custom trade-offs, how to compare quotes line by line. No prices unless supplied in facts.",
+  ),
+  topic(
+    "website-redesign-seo",
+    "web-and-mobile",
+    S.website,
+    ["Redesigning your website without losing Google rankings", "website redesign seo"],
+    ["Prenova spletne strani brez izgube uvrstitev na Googlu", "prenova spletne strani"],
+    "Pre-launch inventory of ranking pages, URL mapping and 301 redirects, keeping content, Search Console after launch, common mistakes that drop traffic.",
+  ),
+  topic(
+    "website-project-brief",
+    "web-and-mobile",
+    S.website,
+    ["What to prepare before you order a new website", "website project brief"],
+    ["Kaj pripraviti pred naročilom nove spletne strani", "priprava na izdelavo spletne strani"],
+    "Goals, target customers, searches to appear for, content and photos, examples you like, domain and hosting access, who approves. Include a short checklist.",
+  ),
+  topic(
+    "wordpress-vs-custom-website",
+    "web-and-mobile",
+    S.website,
+    [
+      "WordPress or a custom-built website: which fits your business?",
+      "wordpress vs custom website",
+    ],
+    [
+      "WordPress ali spletna stran po meri: kaj je bolje za podjetje?",
+      "wordpress ali spletna stran po meri",
+    ],
+    "Neutral comparison: cost, plugins and updates, security, speed, editing, ownership, when WordPress is the right answer and when custom is.",
+  ),
+  topic(
+    "landing-page-enquiries",
+    "web-and-mobile",
+    S.website,
+    ["Landing pages that turn visitors into enquiries", "landing page that converts"],
+    ["Pristajalna stran, ki obiskovalce spremeni v povpraševanja", "pristajalna stran"],
+    "One goal per page, headline and offer, proof without invented numbers, form design, speed, measuring results, connecting to ads and SEO.",
+  ),
+];
+
+const maintenanceRescue: BlogTopic[] = [
+  topic(
+    "taking-over-software-project",
+    "working-with-developers",
+    S.maintenance,
+    [
+      "Taking over a software project from another developer: how it works",
+      "taking over a software project",
+    ],
+    ["Prevzem projekta od drugega razvijalca: kako poteka", "prevzem programske kode"],
+    "What access to collect (code, servers, domains, store accounts), technical review, risks of a handover, documentation, first 30 days, protecting yourself contractually.",
+  ),
+  topic(
+    "broken-app-no-developer",
+    "working-with-developers",
+    S.maintenance,
+    ["Your app stopped working and the developer is gone: what to do", "fix a broken app"],
+    ["Aplikacija ne deluje, razvijalca pa ni več: kaj storiti?", "popravilo aplikacije"],
+    "Immediate steps (do not panic-change things, secure access, back up), finding the cause, choosing a new team, avoiding the same situation again.",
+  ),
+  topic(
+    "app-maintenance-cost",
+    "working-with-developers",
+    S.maintenance,
+    ["What does it cost to maintain an app each year?", "app maintenance cost"],
+    ["Koliko stane vzdrževanje aplikacije na leto?", "stroški vzdrževanja aplikacije"],
+    "Cost drivers (hosting, third-party services, updates, store fees, monitoring, small changes), fixed monthly hours vs ad hoc, budgeting. No prices unless supplied in facts.",
+    { factCheck: true },
+  ),
+  topic(
+    "repair-or-rebuild-app",
+    "working-with-developers",
+    S.maintenance,
+    [
+      "Repair or rebuild? Deciding what to do with a problematic application",
+      "repair or rebuild software",
+    ],
+    [
+      "Popraviti ali razviti na novo? Odločitev pri problematični aplikaciji",
+      "popraviti ali razviti aplikacijo na novo",
+    ],
+    "Signals for each option from the business side (cost of bugs, speed of change, security), partial rebuilds, how to get an honest assessment. Different from legacy-modernisation: focus on recent apps with quality problems, not old systems.",
+  ),
+];
+
+const seoUx: BlogTopic[] = [
+  topic(
+    "appear-in-ai-answers",
+    "web-and-mobile",
+    S.seo,
+    ["How to make your company appear in ChatGPT and Gemini answers", "appear in chatgpt answers"],
+    ["Kako se podjetje prikaže v odgovorih ChatGPT in Gemini", "optimizacija za chatgpt"],
+    "How AI assistants find and cite sources (search-backed answers), clear question-and-answer content, consistent company data, structured data, Bing indexing, being mentioned elsewhere. No guarantees; verify any claim about how a specific product works.",
+    { factCheck: true },
+  ),
+  topic(
+    "google-business-profile",
+    "web-and-mobile",
+    S.seo,
+    [
+      "Google Business Profile: how to show up on the map for local searches",
+      "google business profile setup",
+    ],
+    [
+      "Google Business profil: kako se prikazati na zemljevidu pri lokalnih iskanjih",
+      "google business profil",
+    ],
+    "Setup and verification, categories, services, photos, reviews and replies, consistent name, address and phone, connecting to the website. Verify current Google rules.",
+    { factCheck: true },
+  ),
+  topic(
+    "technical-seo-checklist",
+    "web-and-mobile",
+    S.seo,
+    ["Technical SEO checklist for a company website", "technical seo checklist"],
+    ["Tehnični SEO: kontrolni seznam za spletno stran podjetja", "tehnični seo"],
+    "Indexing, sitemap and robots, titles and descriptions, headings, internal links, redirects, structured data, mobile and Core Web Vitals, hreflang; what owners can check themselves in Search Console.",
+  ),
+  topic(
+    "choosing-seo-provider",
+    "working-with-developers",
+    S.seo,
+    ["Choosing an SEO provider: promises that should worry you", "choosing an seo agency"],
+    ["Kako izbrati SEO izvajalca: obljube, ki bi vas morale skrbeti", "izbira seo agencije"],
+    "Red flags (guaranteed first place, bought links, secret methods), what good reporting looks like, technical vs content work, realistic timelines.",
+  ),
+  topic(
+    "ux-audit",
+    "web-and-mobile",
+    S.uiux,
+    ["UX audit: finding where users give up in your app or website", "ux audit"],
+    [
+      "UX pregled: kje uporabniki odnehajo v vaši aplikaciji ali na strani",
+      "ux pregled aplikacije",
+    ],
+    "Signs you need one, methods (analytics funnels, session review, short user tests), prioritising fixes by impact, what a useful report contains.",
+  ),
+  topic(
+    "app-ui-redesign",
+    "web-and-mobile",
+    S.uiux,
+    ["Redesigning an app's interface without rebuilding the whole app", "app ui redesign"],
+    [
+      "Prenova vmesnika aplikacije brez ponovnega razvoja celotne aplikacije",
+      "prenova uporabniškega vmesnika",
+    ],
+    "Step-by-step redesign starting with problem screens, design system, keeping users on board during changes, measuring before and after.",
+  ),
+];
+
 const clusters: BlogTopic[][] = [
+  websites,
+  maintenanceRescue,
+  seoUx,
   customSoftware,
   workingWithDevelopers,
   webApps,

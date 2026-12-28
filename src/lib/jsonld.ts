@@ -8,6 +8,12 @@ type Json = Record<string, unknown>;
 export const ORG_ID = `${siteConfig.url}/#organization`;
 export const WEBSITE_ID = `${siteConfig.url}/#website`;
 
+const AREA_SERVED = [
+  { "@type": "City", name: "Maribor" },
+  { "@type": "Country", name: "Slovenia" },
+  { "@type": "Place", name: "European Union" },
+];
+
 export function organizationJsonLd(settings: PublicSettings): Json {
   const sameAs = [
     settings.linkedinUrl,
@@ -17,12 +23,14 @@ export function organizationJsonLd(settings: PublicSettings): Json {
   const hasAddress = settings.streetAddress || settings.city;
   return {
     "@context": "https://schema.org",
-    "@type": "Organization",
+    // ProfessionalService is a LocalBusiness type, so Google can tie the company to its address.
+    "@type": hasAddress ? ["Organization", "ProfessionalService"] : "Organization",
     "@id": ORG_ID,
     name: siteConfig.name,
     legalName: siteConfig.legalName,
     url: siteConfig.url,
     logo: absoluteUrl("/icon.svg"),
+    image: absoluteUrl("/og-image/en.png"),
     email: settings.contactEmail || undefined,
     telephone: settings.phone || undefined,
     ...(settings.vatId
@@ -40,7 +48,7 @@ export function organizationJsonLd(settings: PublicSettings): Json {
           addressCountry: siteConfig.country,
         }
       : { "@type": "PostalAddress", addressCountry: siteConfig.country },
-    areaServed: "Europe",
+    areaServed: AREA_SERVED,
     knowsLanguage: ["en", "sl"],
     ...(sameAs.length ? { sameAs } : {}),
   };
@@ -88,7 +96,7 @@ export function serviceJsonLd(args: {
     description: args.description,
     url: absoluteUrl(localePath(args.locale, args.path)),
     provider: { "@id": ORG_ID },
-    areaServed: { "@type": "Place", name: "Europe" },
+    areaServed: AREA_SERVED,
     inLanguage: args.locale,
   };
 }

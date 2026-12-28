@@ -1,8 +1,8 @@
 export const en = {
   meta: {
-    siteTitle: "FIXMAN | Software Development & IT Consulting",
+    siteTitle: "FIXMAN | App & Website Development, Slovenia",
     siteDescription:
-      "FIXMAN d.o.o. is a Slovenian software development and IT consulting company building custom software, web and mobile applications for European businesses.",
+      "FIXMAN d.o.o. from Maribor, Slovenia builds web and mobile apps and websites, maintains and fixes existing software, and handles UI/UX design and SEO.",
   },
   nav: {
     services: "Services",
@@ -41,10 +41,10 @@ export const en = {
     backToBlog: "Back to all articles",
   },
   home: {
-    seoTitle: "Software Development & IT Consulting Company",
+    seoTitle: "Web & Mobile App Development Company in Slovenia",
     seoDescription:
-      "FIXMAN builds custom software, web applications and mobile apps for European businesses, with honest consulting and engineering you can rely on.",
-    eyebrow: "Software development · IT consulting · Slovenia, EU",
+      "Web and mobile app development, websites, software maintenance and repair, UI/UX design and SEO. FIXMAN, Maribor, Slovenia, for businesses across the EU.",
+    eyebrow: "Web & mobile apps · Websites · Maribor, Slovenia",
     heroTitleA: "Software that fits",
     heroTitleEm: "the way",
     heroTitleB: "your business works.",
@@ -65,7 +65,7 @@ export const en = {
     ],
     introFacts: [
       { label: "Company", value: "FIXMAN d.o.o." },
-      { label: "Based in", value: "Slovenia, European Union" },
+      { label: "Based in", value: "Maribor, Slovenia (EU)" },
       { label: "Working languages", value: "English, Slovenian" },
       { label: "Time zone", value: "CET / CEST" },
     ],
@@ -170,7 +170,7 @@ export const en = {
   servicesPage: {
     seoTitle: "Software Development Services",
     seoDescription:
-      "Custom software, web and mobile application development, software consulting, dedicated developers and business automation from FIXMAN in Slovenia.",
+      "Web and mobile app development, websites, software maintenance and repair, UI/UX design, SEO and custom software from FIXMAN in Maribor, Slovenia.",
     eyebrow: "Services",
     title: "Software services for every stage of your product",
     body: "Whether you need a complete product, specialist advice or extra engineering capacity, we offer engagement models that fit how you work.",

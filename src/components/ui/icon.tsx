@@ -2,11 +2,15 @@ import {
   Code2,
   Compass,
   Hotel,
+  LayoutTemplate,
   MonitorSmartphone,
+  Palette,
+  Search,
   Smartphone,
   Users,
   UtensilsCrossed,
   Workflow,
+  Wrench,
   type LucideProps,
 } from "lucide-react";
 import type { IconName } from "@/content/types";
@@ -20,6 +24,10 @@ const map = {
   workflow: Workflow,
   hotel: Hotel,
   utensils: UtensilsCrossed,
+  layout: LayoutTemplate,
+  wrench: Wrench,
+  palette: Palette,
+  search: Search,
 } satisfies Record<IconName, React.ComponentType<LucideProps>>;
 
 export function Icon({ name, ...props }: { name: IconName } & LucideProps) {

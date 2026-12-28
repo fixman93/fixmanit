@@ -2,9 +2,9 @@ import type { Dictionary } from "./en";
 
 export const sl: Dictionary = {
   meta: {
-    siteTitle: "FIXMAN | Razvoj programske opreme in IT svetovanje",
+    siteTitle: "FIXMAN | Izdelava aplikacij in spletnih strani, Maribor",
     siteDescription:
-      "FIXMAN d.o.o. je slovensko podjetje za razvoj programske opreme in IT svetovanje. Razvijamo programsko opremo po meri ter spletne in mobilne aplikacije.",
+      "FIXMAN d.o.o. iz Maribora izdeluje spletne in mobilne aplikacije ter spletne strani, vzdržuje in popravlja obstoječo programsko opremo ter skrbi za UX in SEO.",
   },
   nav: {
     services: "Storitve",
@@ -43,10 +43,10 @@ export const sl: Dictionary = {
     backToBlog: "Nazaj na vse članke",
   },
   home: {
-    seoTitle: "Razvoj programske opreme in IT svetovanje",
+    seoTitle: "Izdelava aplikacij in spletnih strani v Mariboru",
     seoDescription:
-      "FIXMAN razvija programsko opremo po meri, spletne in mobilne aplikacije za podjetja, s poštenim svetovanjem in zanesljivim inženirstvom.",
-    eyebrow: "Razvoj programske opreme · IT svetovanje · Slovenija, EU",
+      "Izdelava spletnih in mobilnih aplikacij ter spletnih strani, vzdrževanje in popravilo programske opreme, UI/UX in SEO. FIXMAN, Maribor, za vso Slovenijo.",
+    eyebrow: "Spletne in mobilne aplikacije · Spletne strani · Maribor, Slovenija",
     heroTitleA: "Programska oprema, ki se prilagodi",
     heroTitleEm: "načinu",
     heroTitleB: "dela vašega podjetja.",
@@ -67,7 +67,7 @@ export const sl: Dictionary = {
     ],
     introFacts: [
       { label: "Podjetje", value: "FIXMAN d.o.o." },
-      { label: "Sedež", value: "Slovenija, Evropska unija" },
+      { label: "Sedež", value: "Maribor, Slovenija (EU)" },
       { label: "Delovna jezika", value: "slovenščina, angleščina" },
       { label: "Časovni pas", value: "CET / CEST" },
     ],
@@ -171,7 +171,7 @@ export const sl: Dictionary = {
   servicesPage: {
     seoTitle: "Storitve razvoja programske opreme",
     seoDescription:
-      "Razvoj programske opreme po meri, spletnih in mobilnih aplikacij, svetovanje, namenski razvijalci in avtomatizacija poslovnih procesov.",
+      "Izdelava spletnih in mobilnih aplikacij ter spletnih strani, vzdrževanje in popravilo programske opreme, UI/UX oblikovanje, SEO in razvoj po meri.",
     eyebrow: "Storitve",
     title: "Storitve za vsako fazo vašega produkta",
     body: "Ne glede na to, ali potrebujete celoten produkt, strokovni nasvet ali dodatne razvojne zmogljivosti, ponujamo oblike sodelovanja, ki ustrezajo vašemu načinu dela.",

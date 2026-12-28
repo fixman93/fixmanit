@@ -56,10 +56,13 @@ Svakih 4 dana izlazi jedna tema na EN i SL, što je oko 90 tema godišnje. Plan 
 
 ## Banka tema
 
-Sve teme su u [src/content/blog-topics.ts](../src/content/blog-topics.ts): **129 tema u 12 skupina**, dovoljno za oko godinu i pol. Cron uzima teme redom, po jednu iz svake skupine, pa uzastopni članci pokrivaju različite usluge.
+Sve teme su u [src/content/blog-topics.ts](../src/content/blog-topics.ts): **144 teme u 15 skupina**, dovoljno za oko godinu i pol do dvije. Cron uzima teme redom, po jednu iz svake skupine, pa uzastopni članci pokrivaju različite usluge. Prve tri skupine ciljaju ljude koji traže izvođača (izrada web stranica, popravke i održavanje, SEO i UX) i idu prve u svakom krugu. Blog teme namjerno ne ciljaju glavne ključne riječi stranica usluga (npr. „izdelava spletnih strani”, „vzdrževanje programske opreme”), da članci ne konkuriraju vlastitim stranicama usluga.
 
 | Skupina                   | Broj tema | Vodi na uslugu                     |
 | ------------------------- | --------- | ---------------------------------- |
+| Spletne strani            | 5         | Website development                |
+| Popravke i održavanje     | 4         | Software maintenance & repair      |
+| SEO i UX                  | 6         | SEO, UI/UX design                  |
 | Programska oprema po meri | 13        | Custom software, Consulting        |
 | Sodelovanje z razvijalci  | 13        | Consulting, Dedicated developers   |
 | Spletne aplikacije        | 13        | Web applications                   |

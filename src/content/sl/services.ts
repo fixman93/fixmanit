@@ -6,9 +6,9 @@ export const services: ServiceContent[] = [
     icon: "code",
     name: "Razvoj programske opreme po meri",
     summary: "Programska oprema, zgrajena okoli tega, kako vaše podjetje dejansko deluje.",
-    seoTitle: "Razvoj programske opreme po meri v Sloveniji",
+    seoTitle: "Razvoj programske opreme po meri v Mariboru",
     seoDescription:
-      "FIXMAN načrtuje in razvija programsko opremo po meri: interne platforme, SaaS produkte in integracije, dostavljene v iteracijah, ki jih lahko sproti pregledujete.",
+      "Razvoj programske opreme po meri iz Maribora: interni sistemi, SaaS produkti in integracije za podjetja po Sloveniji in EU, dostavljeni v preglednih iteracijah.",
     h1: "Razvoj programske opreme po meri za podjetja, ki so prerasla standardna orodja",
     intro: [
       "Večina podjetij pride do točke, ko preglednice, splošne SaaS naročnine in ročne rešitve stanejo več, kot prihranijo. Podatki so razpršeni na petih mestih, procesi so odvisni od ene osebe, ki ve, kako vse skupaj deluje, vsaka nova zahteva pa pomeni novo orodje.",
@@ -158,10 +158,10 @@ export const services: ServiceContent[] = [
     name: "Razvoj spletnih aplikacij",
     summary:
       "Hitre in varne spletne aplikacije ter SaaS platforme, zgrajene s preverjeno tehnologijo.",
-    seoTitle: "Razvoj spletnih aplikacij | React in Next.js",
+    seoTitle: "Izdelava spletnih aplikacij po meri v Mariboru",
     seoDescription:
-      "Razvijamo hitre in varne spletne aplikacije ter SaaS platforme z React, Next.js in TypeScript, od portalov za stranke do kompleksnih produktov.",
-    h1: "Razvoj spletnih aplikacij z React, Next.js in TypeScript",
+      "Izdelava spletnih aplikacij po meri: portali za stranke, rezervacijski sistemi, nadzorne plošče in SaaS platforme. Razvoj v Mariboru, za podjetja po vsej Sloveniji.",
+    h1: "Izdelava spletnih aplikacij po meri, ki so hitre, varne in enostavne za uporabo",
     intro: [
       "Spletna aplikacija je pogosto glavni stik strank, partnerjev in zaposlenih z vašim podjetjem. Hitro se mora naložiti, delovati na vseh napravah, biti varna in ostati enostavna za spreminjanje.",
       "Načrtujemo in razvijamo spletne aplikacije, kot so portali za stranke, SaaS platforme, nadzorne plošče in sistemi za rezervacije, s sodobnim TypeScript skladom, ki je hiter za uporabnike in vzdržljiv za razvijalce.",
@@ -302,10 +302,10 @@ export const services: ServiceContent[] = [
     icon: "phone",
     name: "Razvoj mobilnih aplikacij",
     summary: "Mobilne aplikacije za iOS in Android, ki si logiko delijo z vašo spletno platformo.",
-    seoTitle: "Razvoj mobilnih aplikacij za iOS in Android",
+    seoTitle: "Izdelava mobilnih aplikacij za iOS in Android",
     seoDescription:
-      "Razvoj mobilnih aplikacij za iOS in Android z React Native. Ena koda, naravna izkušnja in tesna povezava z vašo spletno platformo.",
-    h1: "Razvoj mobilnih aplikacij za iOS in Android",
+      "Izdelava mobilnih aplikacij za iOS in Android, od ideje do objave v App Store in Google Play. Ena koda, naravna izkušnja in povezava z vašim sistemom.",
+    h1: "Izdelava mobilnih aplikacij za iOS in Android, od ideje do objave v trgovinah",
     intro: [
       "Stranke in zaposleni imajo telefon vedno pri sebi. Dobro zgrajena mobilna aplikacija prinese vašo storitev v njihov žep, naj gre za rezervacijo mize, pregled urnika izmen ali rezervacijo obroka po znižani ceni pred zaprtjem.",
       "Mobilne aplikacije razvijamo z React Native, zato si iOS in Android delita eno kodo, uporabniki pa kljub temu dobijo naravno izkušnjo in zmogljivost.",

@@ -38,6 +38,10 @@ const CTA_PATHS = [
   "/services/software-consulting",
   "/services/dedicated-developers",
   "/services/business-automation",
+  "/services/website-development",
+  "/services/software-maintenance",
+  "/services/ui-ux-design",
+  "/services/seo-optimization",
   "/industries/hospitality",
   "/industries/restaurant-management",
   "/projects/fixmanhr",
@@ -60,7 +64,8 @@ const SYSTEM_PROMPT = `You write articles for the blog of FIXMAN, a software dev
 
 Facts about FIXMAN you may use, and no others:
 - Legal name FIXMAN, IT storitve in poslovno svetovanje, d.o.o., based in Maribor, Slovenia (EU).
-- Services: custom software development, web application development, mobile app development, software consulting, dedicated developers, business automation.
+- Services: web application development, mobile app development (iOS and Android), website development, maintenance and repair of existing software (including taking over projects from other developers), UI/UX design, SEO optimisation, custom software development, business automation, software consulting, dedicated developers.
+- Serves clients in Maribor, across Slovenia and in the rest of the EU.
 - Industry focus: hospitality and restaurant management.
 - Own products: FixmanHR (workforce management for restaurant teams: employee records, scheduling, leave, overtime, payments and monthly statistics) and Foodnesi (an app that lets restaurants, bakeries and shops sell surplus food at a discount to customers nearby).
 - Works in English and Slovenian.

@@ -1,10 +1,15 @@
+/** Display order: the first six are the core services shown on the home page. */
 export const serviceSlugs = [
-  "custom-software-development",
   "web-application-development",
   "mobile-app-development",
+  "website-development",
+  "software-maintenance",
+  "ui-ux-design",
+  "seo-optimization",
+  "custom-software-development",
+  "business-automation",
   "software-consulting",
   "dedicated-developers",
-  "business-automation",
 ] as const;
 export type ServiceSlug = (typeof serviceSlugs)[number];
 
@@ -14,7 +19,18 @@ export type IndustrySlug = (typeof industrySlugs)[number];
 export const defaultProjectSlugs = ["fixmanhr", "foodnesi"] as const;
 
 export type IconName =
-  "code" | "browser" | "phone" | "compass" | "users" | "workflow" | "hotel" | "utensils";
+  | "code"
+  | "browser"
+  | "phone"
+  | "compass"
+  | "users"
+  | "workflow"
+  | "hotel"
+  | "utensils"
+  | "layout"
+  | "wrench"
+  | "palette"
+  | "search";
 
 export type Item = { title: string; description: string };
 export type Faq = { question: string; answer: string };

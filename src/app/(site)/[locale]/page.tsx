@@ -36,7 +36,7 @@ export async function generateMetadata({ params }: PageProps<"/[locale]">): Prom
 export default async function HomePage({ params }: PageProps<"/[locale]">) {
   const locale = await resolveLocale(params);
   const t = getDictionary(locale);
-  const services = getServices(locale);
+  const services = getServices(locale).slice(0, 6);
   const industries = getIndustries(locale);
   const [projects, posts, settings] = await Promise.all([
     getPublishedProjects(),
